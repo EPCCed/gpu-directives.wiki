@@ -10,7 +10,7 @@
   - Memory allocations allocation per thread ( firstprivate) and on shared memory (cgroup )
 - Different streams
   - overlapping memory transfer and computation or lots of small kernels which are difficult to merge
-- Asynchroneous gpu programming
+- Async gpu programming
   - Tasking and dependencies
 
 **Performance**
