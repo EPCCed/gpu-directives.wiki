@@ -1,4 +1,4 @@
-** Basic Functionality**
+**Basic Functionality**
 
 - Parallelisation over SMs ( teams )
 - Parallelisation over warps ( parallel )
