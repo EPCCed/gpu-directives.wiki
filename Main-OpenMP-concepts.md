@@ -3,6 +3,7 @@
 - Parallelisation over SMs ( teams )
 - Parallelisation over warps ( parallel )
 - Data Transfers ( map directives )
+- ```#pragma omp declare```
 
 **Advanced Topics**
 
