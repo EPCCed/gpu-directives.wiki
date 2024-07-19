@@ -4,7 +4,7 @@
 - Parallelisation over warps ( parallel )
 - Data Transfers ( map directives )
 
-** Advanced Topics **
+**Advanced Topics**
 - Custom mappers
 - Custom memory allocators
   - Memory allocations allocation per thread ( firstprivate) and on shared memory (cgroup )
