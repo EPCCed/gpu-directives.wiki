@@ -19,6 +19,7 @@
   - Tasking and dependencies
 
 **Performance**
+- 
 - Occupancy
 - Memory bandwith ( global/shared ), roofline plot
 - Coalesced access ( global memory )
