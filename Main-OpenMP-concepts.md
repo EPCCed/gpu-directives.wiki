@@ -19,8 +19,8 @@
   - Tasking and dependencies
 
 **Performance**
-- 
+- OPenMP generic( CPU ) mode
 - Occupancy
 - Memory bandwith ( global/shared ), roofline plot
 - Coalesced access ( global memory )
-- Bank Conflicts ( global memory )
+- Bank Conflicts ( shared memory )
