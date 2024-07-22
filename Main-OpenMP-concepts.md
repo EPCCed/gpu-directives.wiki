@@ -15,7 +15,6 @@
   - overlapping memory transfer and computation or lots of small kernels which are difficult to merge
 - Interoperability
   - retrieving and associating device pointers with map directives
-  - interop functionality (?) , 5.1 OpenMP standard
 - Async gpu programming
   - Tasking and dependencies
 
