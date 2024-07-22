@@ -18,6 +18,7 @@
   - can use OpenMP tasking
 - Interoperability
   - retrieving and associating device pointers with map directives
+  - interop ( OpenMP 5.1) not yet implemented by compilers
 - Async gpu programming
   - Tasking and dependencies
 
