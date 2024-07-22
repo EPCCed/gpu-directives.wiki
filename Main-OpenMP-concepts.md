@@ -10,7 +10,7 @@
 - Custom mappers
    - mapping of a class containing pointers
 - Custom memory allocators
-  - Memory allocations allocation per thread ( firstprivate) and on shared memory (cgroup )
+  - Memory allocations allocation per thread ( firstprivate) and on shared memory (pteam )
 - Different streams
   - overlapping memory transfer and computation or lots of small kernels which are difficult to merge
 - Interoperability
