@@ -10,17 +10,16 @@
 - Custom mappers
    - mapping of a class containing pointers
 - Custom memory allocators
-  - Memory allocations allocation per thread ( firstprivate) and on shared memory (pteam )
+  - Memory allocations allocation per thread ( firstprivate) vs shared variables ( may live in shared memory/global memory/local memory )
   - Pinned memory allocation on CPU
-  - shared memory usage hint to the compiler
+  - shared memory allocations
 - Different streams
-  - overlapping memory transfer and computation or lots of small kernels which are difficult to merge
-  - can use OpenMP tasking
+  - submit kernels from multiple threads 
+  - use openmp tasking
+  - main usage: overlapping memory transfers and execution or multiple small kernels which might be difficult to merge 
 - Interoperability
   - retrieving and associating device pointers with map directives
-  - interop ( OpenMP 5.1) not yet implemented by compilers
-- Async gpu programming
-  - Tasking and dependencies
+  - example of using cuFFT ( or any cuda/rocm numerical library ) together with openmp
 
 **Performance**
 - OPenMP generic( CPU ) mode
