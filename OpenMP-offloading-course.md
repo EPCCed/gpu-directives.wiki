@@ -1,4 +1,6 @@
 
+## Main topics
+
 ### Basic Functionality
 
 - Parallelisation over SMs ( teams )
@@ -6,7 +8,7 @@
 - Data Transfers ( map directives )
 - ```#pragma omp declare```
 
-### Advanced Topics**
+### Advanced Topics
 
 - Custom mappers ( #1 )
    - mapping of a class containing pointers
