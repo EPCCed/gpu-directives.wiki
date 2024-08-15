@@ -1,11 +1,11 @@
-**Basic Functionality**
+### Basic Functionality
 
 - Parallelisation over SMs ( teams )
 - Parallelisation over warps ( parallel )
 - Data Transfers ( map directives )
 - ```#pragma omp declare```
 
-**Advanced Topics**
+### Advanced Topics**
 
 - Custom mappers ( #1 )
    - mapping of a class containing pointers
@@ -20,7 +20,8 @@
   -  Dementrate how to use cuda with a variable mapped from openmp and how to use a variable allocated from cuda in openmp.
   - example of using cuFFT ( or any cuda/rocm numerical library ) together with openmp
 
-**Performance**
+### Performance
+
 - OPenMP generic( CPU ) mode
 - Occupancy
 - Memory bandwith ( global/shared ), roofline plot
